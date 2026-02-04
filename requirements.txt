@@ -1,0 +1,11 @@
+streamlit
+gpxpy
+pandas
+numpy
+pydeck
+plotly
+requests
+beautifulsoup4
+pdfplumber
+folium
+streamlit-folium
